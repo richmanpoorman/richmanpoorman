@@ -14,3 +14,15 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+- 🔭 I’m currently working on Traversive.com, a data orchestration platform for financial institutions
+- 🌱 I’m currently learning industry technologies such as Redis
+- 👯 I’m looking to collaborate on more open source projects
+- 🤔 I’m looking for help with finding a job
+- 💬 Ask me about ...
+- 📫 How to reach me: <a href="mailto:matthewkw123@gmail.com">Email</a>
+- 😄 Pronouns: He/Him/His
+- ⚡ Fun fact: I've been coding since I was 12 (although I have to admit I was quite bad back then)
+
+I graduated Summa Cum Laude as a Computer Science major from Tufts University and actively seeking a full-time opportunity as a software developer or solutions architect.
+
+I like to solve puzzles and play board games. I bring that creative problem solving energy to everything that I do. I have experience across the full breadth of software development, working to both integrate the different facets of AI technologies to meet customer needs. During my time at AS Watsons, I especially enjoyed developing the plan to put the pieces together in a modular and extensible way, and found it gratifying to find my design flexibly adapt to changes in requirements. 
